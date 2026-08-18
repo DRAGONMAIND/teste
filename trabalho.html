@@ -1,0 +1,197 @@
+<!DOCTYPE html> 
+<html lang="pt-BR"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>Dragon Portfolio | Serviços Digitais</title> 
+    <!-- Seus arquivos CSS externos (Igual você já faz) --> 
+    <link rel="stylesheet" href="pcss.css"> 
+    <!-- ADICIONE OUTROS ARQUIVOS CSS EXTERNOS AQUI SE QUISER --> 
+    <!-- <link rel="stylesheet" href="outro-estilo.css"> -->
+
+    <!-- ESTILO DO BOTÃO DE MÚSICA CYBER-DRAGON -->
+    <style>
+        .music-toggle-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 9999;
+            background: rgba(0, 0, 0, 0.8);
+            color: #00ffcc; /* Verde neon estilo Cyberpunk */
+            border: 2px solid #00ffcc;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            font-size: 20px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 15px rgba(0, 255, 204, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .music-toggle-btn:hover {
+            transform: scale(1.1);
+            background: #00ffcc;
+            color: #000;
+            box-shadow: 0 0 25px rgba(0, 255, 204, 0.8);
+        }
+    </style>
+</head> 
+<body> 
+    <!-- Linha de Brilho Superior Neon --> 
+    <div class="top-bar"></div> 
+
+    <!-- ELEMENTO DE ÁUDIO EM SEGUNDO PLANO --> 
+    <audio id="bgMusic" autoplay loop src="hisohkahp.mp3"></audio> 
+
+    <!-- BOTÃO FLUTUANTE DE CONTROLE DA MÚSICA -->
+    <button id="musicToggle" class="music-toggle-btn" title="Ativar/Desativar Música">🔇</button>
+
+    <!-- Cabeçalho / Hero --> 
+    <header class="hero"> 
+        <div class="container"> 
+            <!-- Foto de Perfil --> 
+            <div class="profile-container"> 
+                <img src="tohru.jpg" alt="Sua Foto de Perfil" class="profile-img"> 
+            </div> 
+            <div class="logo">DRAGON EXECUTOR</div> 
+            <h1>Execute Ideias. Maximize Resultados.</h1> 
+            <p>Desenvolvimento de sistemas, escrita de código web e otimização de softwares individuais da suíte Microsoft Office.</p> 
+            <div class="hero-buttons"> 
+                <a href="#contato" class="btn-primary">Solicitar Serviço</a> 
+                <a href="#servicos" class="btn-secondary">Ver Recursos</a> 
+            </div> 
+        </div> 
+    </header> 
+
+    <!-- Seção de Serviços --> 
+    <section id="servicos" class="servicos"> 
+        <div class="container"> 
+            <h2>Módulos Disponíveis</h2> 
+            <p class="subtitle">Clique no módulo desejado para iniciar um atendimento instantâneo via WhatsApp</p> 
+            <div class="grid-servicos"> 
+                <!-- Serviço 1: Atendimento ao Público --> 
+                <a href="https://web.whatsapp.com/send?phone=5511947594262&text=ola%20gostaria%20de%20solicitar%20um%20cervi%C3%A7o" target="_blank" class="card spec-web"> 
+                    <img src="atz.jfif" alt="Desenvolvimento" class="app-icon"> 
+                    <h3>atendimento ao publico</h3> 
+                    <p>Atendimento ao publico caso de duvidas ou problemas</p> 
+                    <span class="version-tag">v3.5 Estável</span> 
+                </a> 
+                <!-- Serviço 2: Escrita de Código HTML --> 
+                <a href="https://web.whatsapp.com/send?phone=5511947594262&text=ola%20gostaria%20de%20solicitar%20um%20cervi%C3%A7o" target="_blank" class="card spec-html"> 
+                    <img src="html.jpg" alt="HTML" class="app-icon"> 
+                    <h3>Escrita de Código HTML</h3> 
+                    <p>Estruturação de páginas web limpas, desenvolvimento de componentes customizados e correção de bugs estruturais em códigos existentes.</p> 
+                    <span class="version-tag">Código Limpo</span> 
+                </a> 
+                <!-- Serviço 3: Word --> 
+                <a href="https://web.whatsapp.com/send?phone=5511947594262&text=ola%20gostaria%20de%20solicitar%20um%20cervi%C3%A7o" target="_blank" class="card spec-word"> 
+                    <img src="w.png" alt="Microsoft Word" class="app-icon"> 
+                    <h3>Microsoft Word</h3> 
+                    <p>Formatação técnica avançada de documentos, criação de relatórios corporativos automatizados, malas diretas e padronização ABNT.</p> 
+                    <span class="version-tag">Documentos</span> 
+                </a> 
+                <!-- Serviço 4: Excel --> 
+                <a href="https://web.whatsapp.com/send?phone=5511947594262&text=ola%20gostaria%20de%20solicitar%20um%20cervi%C3%A7o" target="_blank" class="card spec-excel"> 
+                    <img src="xxx.png" alt="Microsoft Excel" class="app-icon"> 
+                    <h3>Microsoft Excel</h3> 
+                    <p>Construção de painéis, automação com macros VBA, fórmulas complexas, tratamento de dados em massa e dashboards visuais.</p> 
+                    <span class="version-tag">Planilhas</span> 
+                </a> 
+                <!-- Serviço 5: PowerPoint --> 
+                <a href="https://web.whatsapp.com/send?phone=5511947594262&text=ola%20gostaria%20de%20solicitar%20um%20cervi%C3%A7o" target="_blank" class="card spec-powerpoint"> 
+                    <img src="p.jfif" alt="Microsoft PowerPoint" class="app-icon"> 
+                    <h3>Microsoft PowerPoint</h3> 
+                    <p>Criação de apresentações profissionais em alto nível para reuniões, relatórios executivos e pitches comerciais de impacto.</p> 
+                    <span class="version-tag">Slides</span> 
+                </a> 
+                <!-- Serviço 6: Outlook --> 
+                <a href="https://web.whatsapp.com/send?phone=5511947594262&text=ola%20gostaria%20de%20solicitar%20um%20cervi%C3%A7o" target="_blank" class="card spec-outlook"> 
+                    <img src="o.jfif" alt="Microsoft Outlook" class="app-icon"> 
+                    <h3>Microsoft Outlook</h3> 
+                    <p>Configuração e gerenciamento avançado de e-mails corporativos, automação de respostas, agendas de reuniões e contatos.</p> 
+                    <span class="version-tag">E-mail Suite</span> 
+                </a> 
+            </div> 
+        </div> 
+    </section> 
+
+    <!-- Seção de Contato Geral --> 
+    <section id="contato" class="contato"> 
+        <div class="container"> 
+            <div class="contact-box"> 
+                <h2>Pronto para Inicializar?</h2> 
+                <p>Clique abaixo para abrir um canal de atendimento geral direto via WhatsApp e fazer seu orçamento.</p> 
+                <a href="https://web.whatsapp.com/send?phone=5511947594262&text=ola%20gostaria%20de%20solicitar%20um%20cervi%C3%A7o" target="_blank" class="btn-whatsapp">Conectar via WhatsApp</a> 
+            </div> 
+        </div> 
+    </section> 
+
+    <footer> 
+        <p>&copy; 2026 Dragon Portfolio. Desenvolvido no estilo Cyber-Dragon.</p> 
+    </footer> 
+
+    <!-- ATIVADOR E CONTROLADOR DE ÁUDIO --> 
+    <script> 
+        const audio = document.getElementById('bgMusic'); 
+        const btnToggle = document.getElementById('musicToggle');
+        
+        // Configura o volume inicial para o máximo (1.0)
+        audio.volume = 1.0; 
+
+        // Atualiza visualmente o ícone do botão dependendo do status da música
+        function atualizarIcone() {
+            if (audio.paused) {
+                btnToggle.innerText = '🔇';
+            } else {
+                btnToggle.innerText = '🔊';
+            }
+        }
+
+        // Função para tentar tocar a música de forma inteligente
+        function tentarTocarMusica() { 
+            if (audio.paused) { 
+                audio.play()
+                    .then(() => { 
+                        atualizarIcone();
+                        removerOuvintesDeEntrada(); 
+                    }) 
+                    .catch(err => console.log("Aguardando interação real do usuário...")); 
+            } 
+        } 
+
+        // Escuta os movimentos e ações iniciais do usuário no site para dar o play automático
+        window.addEventListener('click', tentarTocarMusica); 
+        window.addEventListener('mousemove', tentarTocarMusica); 
+        window.addEventListener('touchstart', tentarTocarMusica); 
+        window.addEventListener('keydown', tentarTocarMusica); 
+
+        function removerOuvintesDeEntrada() { 
+            window.removeEventListener('click', tentarTocarMusica); 
+            window.removeEventListener('mousemove', tentarTocarMusica); 
+            window.removeEventListener('touchstart', tentarTocarMusica); 
+            window.removeEventListener('keydown', tentarTocarMusica); 
+        } 
+
+        // Ação manual de clicar diretamente no botão flutuante
+        btnToggle.addEventListener('click', (e) => {
+            // Evita que o evento de clique na janela interfira aqui
+            e.stopPropagation(); 
+            
+            if (audio.paused) {
+                audio.play();
+                removerOuvintesDeEntrada();
+            } else {
+                audio.pause();
+            }
+            atualizarIcone();
+        });
+
+        // Tenta tocar no primeiro milissegundo caso o navegador já permita
+        tentarTocarMusica();
+    </script> 
+    <script src="ptpen.js"></script> 
+</body> 
+</html>

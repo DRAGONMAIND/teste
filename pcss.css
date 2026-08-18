@@ -1,0 +1,250 @@
+/* Configurações Gerais - Tema Dark Dragon */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #0b0505; /* Fundo escuro puxado para o vermelho/preto */
+    color: #e2e8f0;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.top-bar {
+    height: 4px;
+    background: linear-gradient(90deg, #e73904, #e00000);
+    box-shadow: 0 0 15px #ff2b2b;
+}
+
+/* Foto de Perfil */
+.profile-container {
+    margin-bottom: 20px;
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ff2b2b; /* Vermelho Neon */
+    box-shadow: 0 0 20px rgba(255, 43, 43, 0.6);
+    transition: transform 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+    border-color: #ff6600; /* Laranja de fogo no hover */
+    box-shadow: 0 0 20px rgba(255, 102, 0, 0.7);
+}
+
+/* Cabeçalho / Hero */
+.hero {
+    background: radial-gradient(circle at top, #2a0808 0%, #0b0505 70%); /* Brilho avermelhado de fundo */
+    padding: 80px 0 80px 0;
+}
+
+.logo {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: #ff2b2b; /* Vermelho Neon */
+    text-shadow: 0 0 12px rgba(255, 43, 43, 0.7);
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.hero p {
+    font-size: 1.15rem;
+    color: #94a3b8;
+    margin-bottom: 40px;
+    max-width: 650px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ==========================================================================
+   PAINEL EXECUTOR JAVASCRIPT
+   ========================================================================== */
+.code-executor-box {
+    background: #050202;
+    border: 1px solid rgba(255, 43, 43, 0.3); /* Borda Vermelha */
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto 40px auto;
+    text-align: left;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.7);
+    overflow: hidden;
+}
+
+.box-header {
+    background: #1a0808; /* Topo do painel avermelhado escuro */
+    padding: 10px 15px;
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.dots {
+    display: flex;
+    gap: 6px;
+    margin-right: 15px;
+}
+
+.dot { width: 10px; height: 10px; border-radius: 50%; }
+.dot.red { background-color: #ff5f56; }
+.dot.yellow { background-color: #ffbd2e; }
+.dot.green { background-color: #27c93f; }
+
+.box-title {
+    color: #64748b;
+    font-family: monospace;
+    font-size: 0.85rem;
+    flex-grow: 1;
+}
+
+/* Botão de Copiar interno da barra */
+.copy-btn {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #94a3b8;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+.copy-btn:hover {
+    color: #fff;
+    border-color: #ff2b2b;
+    background: rgba(255, 43, 43, 0.1);
+}
+
+.code-display { padding: 20px; overflow-x: auto; margin: 0; }
+.code-display code { font-family: 'Courier New', Courier, monospace; font-size: 0.95rem; color: #e2e8f0; line-height: 1.5; }
+
+/* Colorização do JavaScript (Syntax Highlighting) */
+.keyword { color: #ff3366; font-weight: bold; }   /* Rosa/Vermelho elétrico */
+.variable { color: #facc15; }                     
+.class-name { color: #ff6600; }                  /* Laranja fogo */
+.method { color: #ff2b2b; }                      /* Vermelho para métodos */
+.string { color: #10b981; }                      
+
+/* Botões Gerais */
+.hero-buttons { display: flex; justify-content: center; gap: 15px; flex-wrap: wrap; }
+.btn-primary { 
+    display: inline-block; 
+    background: linear-gradient(135deg, #ff2b2b 0%, #8b0000 100%); /* Degradê de Fogo */
+    color: #fff; 
+    padding: 14px 35px; 
+    text-decoration: none; 
+    border-radius: 6px; 
+    font-weight: bold; 
+    box-shadow: 0 4px 15px rgba(255, 43, 43, 0.4); 
+    transition: all 0.3s ease; 
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255, 43, 43, 0.7); }
+
+.btn-secondary { 
+    display: inline-block; 
+    background-color: rgba(255, 255, 255, 0.05); 
+    color: #fff; 
+    padding: 14px 35px; 
+    text-decoration: none; 
+    border-radius: 6px; 
+    font-weight: bold; 
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    transition: all 0.3s ease; 
+}
+.btn-secondary:hover { background-color: rgba(255, 255, 255, 0.1); border-color: #ff2b2b; }
+
+.btn-whatsapp { 
+    display: inline-block; 
+    background: linear-gradient(135deg, #ff6600, #cc3300); /* Botão do Zap em Laranja Flamejante */
+    color: #fff; 
+    padding: 16px 40px; 
+    text-decoration: none; 
+    border-radius: 6px; 
+    font-weight: bold; 
+    font-size: 1.1rem; 
+    box-shadow: 0 4px 15px rgba(255, 102, 0, 0.3); 
+    transition: all 0.3s ease; 
+}
+.btn-whatsapp:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(255, 102, 0, 0.6); }
+
+/* Seção de Serviços */
+.servicos { padding: 100px 0; background-color: #0b0505; }
+.servicos h2 { font-size: 2.5rem; margin-bottom: 10px; color: #fff; }
+.subtitle { color: #64748b; margin-bottom: 50px; font-size: 1.1rem; }
+.grid-servicos { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+
+/* Cartões */
+.card { 
+    background: rgba(30, 15, 15, 0.4); 
+    border: 1px solid rgba(255, 43, 43, 0.15); 
+    padding: 35px 25px; 
+    border-radius: 12px; 
+    text-align: left; 
+    position: relative; 
+    transition: all 0.3s ease; 
+    display: flex; 
+    flex-direction: column; 
+}
+.card:hover { transform: translateY(-5px); }
+.app-icon { width: 50px; height: 50px; object-fit: contain; margin-bottom: 20px; }
+.card h3 { font-size: 1.3rem; margin-bottom: 12px; color: #ffffff; }
+.card p { color: #94a3b8; font-size: 0.9rem; margin-bottom: 40px; }
+.version-tag { position: absolute; bottom: 20px; right: 25px; font-size: 0.75rem; background-color: rgba(255, 43, 43, 0.1); color: #ff6666; padding: 3px 10px; border-radius: 20px; border: 1px solid rgba(255, 43, 43, 0.2); font-weight: bold; }
+
+/* Hovers Neon Aplicativos */
+.card.spec-web:hover { border-color: #ff2b2b; box-shadow: 0 10px 25px rgba(255, 43, 43, 0.25); }
+.card.spec-html:hover { border-color: #f06529; box-shadow: 0 10px 25px rgba(240, 101, 41, 0.2); }
+.card.spec-js:hover { border-color: #facc15; box-shadow: 0 10px 25px rgba(250, 204, 21, 0.25); } 
+.card.spec-word:hover { border-color: #2b579a; box-shadow: 0 10px 25px rgba(43, 87, 154, 0.25); }
+.card.spec-excel:hover { border-color: #217346; box-shadow: 0 10px 25px rgba(33, 115, 70, 0.25); }
+.card.spec-powerpoint:hover { border-color: #b7472a; box-shadow: 0 10px 25px rgba(183, 71, 42, 0.25); }
+.card.spec-outlook:hover { border-color: #0078d4; box-shadow: 0 10px 25px rgba(0, 120, 212, 0.25); }
+
+/* Caixa de Contato */
+.contato { padding: 60px 0 120px 0; }
+.contact-box { 
+    background: linear-gradient(135deg, #200a0a 0%, #0f0505 100%); 
+    border: 1px solid rgba(255, 43, 43, 0.15); 
+    padding: 60px 40px; 
+    border-radius: 16px; 
+    max-width: 800px; 
+    margin: 0 auto; 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.5); 
+}
+.contact-box h2 { font-size: 2.2rem; margin-bottom: 15px; color: #fff; }
+.contact-box p { margin-bottom: 35px; color: #94a3b8; }
+
+footer { 
+    background-color: #050202; 
+    color: #645555; 
+    text-align: center; 
+    padding: 30px 0; 
+    font-size: 0.85rem; 
+    border-top: 1px solid rgba(255, 43, 43, 0.05); 
+}
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2.2rem; }
+    .contact-box { padding: 40px 20px; }
+}
